@@ -1,0 +1,10 @@
+x = 27
+y = 15
+summ = x + y
+reduct = x - y
+multi = x * y
+division = float(x/y)
+print(f"{x} + {y} = {summ}")
+print(f"{x} - {y} = {reduct}")
+print(f"{x} * {y} = {multi}")
+print(f"{x} / {y} = {division}")
